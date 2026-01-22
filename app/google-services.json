@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "979649430505",
+    "project_id": "iteb030",
+    "storage_bucket": "iteb030.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979649430505:android:b21e6f0f6f86027f24c178",
+        "android_client_info": {
+          "package_name": "com.example.a23iteb030"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyZcQjP6soe2qNpk3e8F6H9M8NS49CxRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
